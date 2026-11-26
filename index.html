@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="birthday-border" aria-hidden="true">
+        <span class="border-decoration border-decoration-top-left">🎈</span>
+        <span class="border-decoration border-decoration-top-left-sparkle">✨</span>
+        <span class="border-decoration border-decoration-top-right">🎊</span>
+        <span class="border-decoration border-decoration-left-upper">🎁</span>
+        <span class="border-decoration border-decoration-left-middle">🎉</span>
+        <span class="border-decoration border-decoration-left-lower">✨</span>
+        <span class="border-decoration border-decoration-right-upper">🎂</span>
+        <span class="border-decoration border-decoration-right-middle">✨</span>
+        <span class="border-decoration border-decoration-right-lower">🎈</span>
+        <span class="border-decoration border-decoration-bottom-left">🎁</span>
+        <span class="border-decoration border-decoration-bottom-right">🎂</span>
+    </div>
+
+    <main class="container">
+
+        <h1>Happy Birthday!</h1>
+
+        <p class="subtitle">
+            It's me again
+        </p>
+
+        <!-- Birthday Gift -->
+        <div class="gift-stage">
+            <button id="gift" class="gift" type="button" aria-label="Open Nata's birthday gift" aria-expanded="false">
+                <div class="gift-lid">
+                    <span class="bow bow-left"></span>
+                    <span class="bow bow-right"></span>
+                    <span class="bow-knot"></span>
+                </div>
+                <div class="gift-box">
+                    <div class="ribbon"></div>
+                    <span class="heart heart-one">♡</span>
+                    <span class="heart heart-two">♡</span>
+                    <span class="heart heart-three">♡</span>
+                </div>
+            </button>
+
+            <div class="quote-layout">
+                <aside class="quote-paper" aria-label="A quote">
+                    <p>
+                        <span>“Maybe,</span>
+                        <span>Forever</span>
+                        <span>Was a word meant</span>
+                        <span>For memories and</span>
+                        <span>Not people.”</span>
+                    </p>
+                </aside>
+                <div class="photo-group">
+                    <div class="quote-photos" aria-label="Two birthday memories">
+                        <figure>
+                            <img src="images/IMG_1327.jpg" alt="A game avatar with friends">
+                        </figure>
+                        <figure>
+                            <img src="images/IMG_1319.jpg" alt="Two game avatars together">
+                        </figure>
+                    </div>
+                    <div class="surprise-area">
+                        <button id="surpriseButton" class="surprise-button" type="button" aria-expanded="false">
+                            Read another message ♡
+                        </button>
+                        <div id="surpriseMessage" class="surprise-message" aria-hidden="true">
+                            <p>I'm sorry I sabotaged our relationship.</p>
+                            <p>I'll always appreciate everything you did for me.</p>
+                            <p>Live a joyful life.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="envelope" class="envelope" aria-live="polite">
+                <div class="letter">
+                    <h2>Dear Nata, ♡</h2>
+                    <p>
+                        Te deseo un feliz cumpleaños.
+                    </p>
+                    <p>
+                        Espero que te la pases bien y disfrutes de tu día.
+                    </p>
+                    <p>
+                        Espero que pases una navidad feliz y que tengas buena salud.
+                    </p>
+                    <p>
+                        Gracias por haber sido parte de mi vida.
+                    </p>
+                    <p class="signature">With love, Nicole ♡</p>
+                </div>
+            </div>
+
+            <div id="confetti" class="confetti" aria-hidden="true"></div>
+        </div>
+
+        <div class="celebration-controls">
+            <div id="musicControls" hidden>
+                <button id="musicPlayButton" class="music-toggle" type="button">
+                    Play music ♫
+                </button>
+                <p id="musicStatus" class="music-status" aria-live="polite">Music is paused.</p>
+            </div>
+
+            <section class="cake-area" aria-label="Birthday cake">
+                <p id="cakeInstruction">Make a wish and click the candles!</p>
+                <button id="birthdayCake" class="birthday-cake" type="button"
+                        aria-label="Blow out the birthday candles" aria-pressed="false">
+                    <span class="candles" aria-hidden="true">
+                        <span class="candle"><span class="flame"></span></span>
+                        <span class="candle"><span class="flame"></span></span>
+                        <span class="candle"><span class="flame"></span></span>
+                    </span>
+                    <span class="cake-top"></span>
+                    <span class="cake-layer"></span>
+                    <span class="cake-base"></span>
+                </button>
+            </section>
+        </div>
+
+        <audio id="birthdayMusic" loop>
+            <source src="music/turning-page.mp3" type="audio/mpeg">
+        </audio>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
